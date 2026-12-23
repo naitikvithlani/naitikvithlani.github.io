@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://naitikvithlani.github.io/sitemap.xml
